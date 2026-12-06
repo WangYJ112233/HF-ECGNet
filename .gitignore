@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data and outputs (never committed; see "Outputs and privacy" in README.md)
+/raw/
+/outputs/
+/figures/

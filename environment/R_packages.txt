@@ -1,0 +1,13 @@
+# R 4.5.2 (2025-10-31). Packages used for the figures and the Fine–Gray model, with the versions at the time of analysis:
+dplyr 1.2.1
+ggplot2 4.0.3
+ggtext 0.2.0
+jsonlite 2.0.0
+patchwork 1.3.2
+ragg 1.5.2
+readr 2.2.0
+S7 0.2.2
+scales 1.4.0
+survival 3.8.9
+systemfonts 1.3.2
+tidyr 1.3.2
